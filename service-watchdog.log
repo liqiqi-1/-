@@ -1,0 +1,34 @@
+[2026-06-02 23:09:07] Watchdog started for frontend:5173 and backend:8000
+[2026-06-02 23:09:09] Starting backend: npm run api
+[2026-06-03 10:33:30] Watchdog started for frontend:5173 and backend:8000
+[2026-06-03 10:33:33] Starting frontend: npm run dev
+[2026-06-03 10:33:33] Starting backend: npm run api
+[2026-06-04 23:31:00] Watchdog started for frontend:5173 and backend:8000
+[2026-06-04 23:31:02] Starting frontend: npm run dev
+[2026-06-04 23:31:02] Starting backend: npm run api
+[2026-06-05 15:33:33] Watchdog started for frontend:5173 and backend:8000
+[2026-06-05 15:33:34] Starting frontend: npm run dev
+[2026-06-05 15:33:34] Starting backend: npm run api
+[2026-06-07 00:49:31] Watchdog started for frontend:5173 and backend:8000
+[2026-06-07 00:52:24] Watchdog started for frontend:5173 and backend:8000
+[2026-06-07 00:52:25] Starting frontend: npm run dev
+[2026-06-07 00:52:25] Starting backend: npm run api
+[2026-06-07 08:23:32] Watchdog started for frontend:5173 and backend:8000
+[2026-06-07 08:23:34] Starting frontend: npm run dev
+[2026-06-07 08:23:34] Starting backend: npm run api
+[2026-06-10 10:45:45] Watchdog started for frontend:5173 and backend:8000
+[2026-06-10 10:45:47] Starting frontend: npm run dev
+[2026-06-10 10:45:48] Starting backend: npm run api
+[2026-06-12 13:23:56] Watchdog started for frontend:5173 and backend:8000
+[2026-06-12 15:59:32] Watchdog started for frontend:5173 and backend:8000
+[2026-06-12 17:02:18] Watchdog started for frontend:5173 and backend:8000
+[2026-06-12 17:02:19] Starting frontend: npm run dev
+[2026-06-12 17:02:20] Starting backend: npm run api
+[2026-06-12 17:26:47] Starting backend: npm run api
+[2026-06-17 15:52:00] Watchdog started for frontend:5173 and backend:8000
+[2026-06-17 15:52:01] Starting backend: npm run api
+[2026-06-17 17:44:39] Starting frontend: npm run dev
+[2026-06-17 17:44:39] Starting backend: npm run api
+[2026-06-17 18:03:19] Watchdog started for frontend:5173 and backend:8000
+[2026-06-17 18:03:21] Starting frontend: npm run dev
+[2026-06-17 18:03:21] Starting backend: npm run api

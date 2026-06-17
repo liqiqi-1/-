@@ -1,0 +1,6 @@
+[32mINFO[0m:     Started server process [[36m19604[0m]
+[32mINFO[0m:     Waiting for application startup.
+[32mINFO[0m:     Application startup complete.
+[31mERROR[0m:    [Errno 10048] error while attempting to bind on address ('0.0.0.0', 8000): [winerror 10048] Í¨³£Ã¿¸öÌ×½Ó×ÖµØÖ·(Ğ­Òé/ÍøÂçµØÖ·/¶Ë¿Ú)Ö»ÔÊĞíÊ¹ÓÃÒ»´Î¡£
+[32mINFO[0m:     Waiting for application shutdown.
+[32mINFO[0m:     Application shutdown complete.
